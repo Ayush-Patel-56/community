@@ -19,6 +19,7 @@ For detailed description of the roles, see [Governance](./GOVERNANCE.md) page.
 | Darshan Jain  | [ddjain](https://github.com/ddjain)                   | nnd.darshan@gmail.com   |  Maintainer | 
 | Sahil Shah  | [shahsahil264](https://github.com/shahsahil264)                   | sahshah@redhat.com   |  Member | 
 | Ayush Kumar  | [StrikerEureka34](https://github.com/StrikerEureka34)                   | nayush2001@gmail.com   |  Dedicated Contributor | 
+| Somay Kousis  | [Somay-kousis](https://github.com/Somay-kousis)                   | somaykousis@gmail.com   |  Dedicated Contributor | 
 
 
 Note : It is mandatory for all Krkn community members to follow our [Code of Conduct](./CODE_OF_CONDUCT.md)
