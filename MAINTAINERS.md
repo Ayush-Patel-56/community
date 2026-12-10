@@ -21,6 +21,7 @@ For detailed description of the roles, see [Governance](./GOVERNANCE.md) page.
 | Ayush Kumar  | [StrikerEureka34](https://github.com/StrikerEureka34)                   | nayush2001@gmail.com   |  Dedicated Contributor | 
 | Somay Kousis  | [Somay-kousis](https://github.com/Somay-kousis)                   | somaykousis@gmail.com   |  Dedicated Contributor | 
 | Bento Salles Florido  | [Benebo7](https://github.com/Benebo7)                   | bentosf1810@gmail.com   |  Dedicated Contributor | 
+| Ayush Patel  | [Ayush-Patel-56](https://github.com/Ayush-Patel-56)                   | ayushpatel2731@gmail.com   |  Dedicated Contributor | 
 
 
 Note : It is mandatory for all Krkn community members to follow our [Code of Conduct](./CODE_OF_CONDUCT.md)
